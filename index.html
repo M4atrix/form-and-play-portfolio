@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Freelance UX, graphic design, and interactive media portfolio.">
+<title>Form &amp; Play — Design Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="profile.js"></script>
+<script defer src="site.js"></script>
+</head>
+<body id="home">
+<header class="site-header">
+<div class="shell top">
+<a class="mark" href="#home"><span class="symbol" aria-hidden="true">✳</span><span data-profile="name">Form &amp; Play</span></a>
+<nav aria-label="Main navigation"><a href="#home">Home</a><a href="#work">Work</a><a href="#about">About</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a></nav>
+</div>
+</header>
+<main class="shell">
+<section class="hero" aria-labelledby="intro">
+<div>
+<p class="eyebrow"><span class="dot"></span> OPEN TO FREELANCE PROJECTS</p>
+<h1 id="intro">UX &amp; graphic design</h1>
+<p class="intro">Video editing and a background in game development.</p>
+<a class="pill primary" href="#work">Explore my work</a>
+</div>
+<figure class="hero-art">
+  <div class="hero-poster" role="img" aria-label="Red and white typographic artwork for graphic design and video editing">
+    <div class="poster-type" aria-hidden="true"><span>Graphic<br>design</span><span class="poster-video">Video<br>editing</span></div>
+    <div class="poster-symbol" aria-hidden="true"><i></i><b></b></div>
+  </div>
+  <figcaption class="art-label">UX / GRAPHIC DESIGN / VIDEO EDITING / INTERACTIVE MEDIA</figcaption>
+</figure>
+</section>
+<section id="work" class="work" aria-labelledby="work-title">
+<div class="section-head"><div><p class="eyebrow accent">PORTFOLIO</p><h2 id="work-title">Selected work</h2></div><div class="filters" aria-label="Filter projects"><button aria-pressed="true" data-filter="All">All work</button><button aria-pressed="false" data-filter="UX Design">UX</button><button aria-pressed="false" data-filter="Graphic Design">Graphic design</button><button aria-pressed="false" data-filter="Game & Interactive">Games</button></div></div>
+<p class="work-note">Internship work, game prototypes, and design concepts.</p>
+<div class="grid" id="projects"></div>
+</section>
+<section class="about" id="about">
+<div><p class="eyebrow accent">ABOUT</p><h2>Behind the work</h2><p class="bio" data-profile="bio"></p></div>
+<div class="profile">
+  <div class="profile-column">
+    <section hidden><h3>Experience</h3><ul data-entries="experience"></ul></section>
+    <section hidden><h3>Education</h3><ul data-entries="education"></ul></section>
+    <section class="certificates" id="certificates" aria-labelledby="certificates-title">
+      <h3 id="certificates-title">Certificates</h3>
+      <div class="certificate-grid">
+        <article class="certificate">
+          <a href="certificates/ui-ux-for-beginners.png" target="_blank" rel="noopener" aria-label="View full-size UI / UX for Beginners certificate">
+            <img src="certificates/ui-ux-for-beginners.png" alt="Certificate of completion for UI / UX for Beginners" loading="lazy">
+          </a>
+          <div class="certificate-details">
+            <h4>UI / UX for Beginners</h4>
+            <p>Great Learning Academy · <time datetime="2023-12">December 2023</time></p>
+          </div>
+        </article>
+        <article class="certificate">
+          <a href="certificates/github-copilot.png" target="_blank" rel="noopener" aria-label="View full-size Prompt Engineering with GitHub Copilot certificate">
+            <img src="certificates/github-copilot.png" alt="Thai MOOC certificate of completion for Prompt Engineering with GitHub Copilot" loading="lazy">
+          </a>
+          <div class="certificate-details">
+            <h4>Prompt Engineering with GitHub Copilot</h4>
+            <p>Microsoft Thailand via Thai MOOC · <time datetime="2025-11-09">9 November 2025</time></p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section hidden><h3>Languages</h3><ul data-entries="languages"></ul></section>
+  </div>
+  <div class="profile-column">
+    <section hidden><h3>Tools</h3><ul data-entries="tools"></ul></section>
+    <section hidden><h3>Coding skills</h3><ul data-entries="coding"></ul></section>
+  </div>
+</div>
+</section>
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div>
+    <h2 id="contact-title">CONTACT</h2>
+    <ul class="contact-details">
+      <li id="contact-email" hidden><a id="email-link"></a></li>
+      <li>Tel: <a href="tel:0882925938">0882925938</a></li>
+      <li>Line: chwtw</li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="shell foot"><a href="#home" class="mark"><span class="symbol" aria-hidden="true">✳</span><span data-profile="name">Form &amp; Play</span></a><button id="edit-profile" class="text-button">Edit portfolio details</button></footer>
+<dialog id="case" aria-labelledby="case-title"><div class="dialog-bar"><p class="eyebrow accent">CONCEPT PROJECT</p><form method="dialog"><button aria-label="Close project">Close</button></form></div><div id="case-content"></div></dialog>
+<dialog id="editor" aria-labelledby="editor-title"><div class="dialog-bar"><h2 id="editor-title">Edit portfolio details</h2><form method="dialog"><button aria-label="Close editor">Close</button></form></div><p>Preview changes in this browser. Download the profile file and replace <code>profile.js</code> in your site files to make the changes part of the site.</p><form id="profile-form"><label>Display name<input name="name" placeholder="Form & Play"></label><label>Contact email<input name="email" type="email" placeholder="you@example.com"></label><label>About me<textarea name="bio" rows="4"></textarea></label><label>Experience<textarea name="experience" rows="7" placeholder="Organization | Role, followed by the description on the next line"></textarea></label><label>Education<textarea name="education" rows="3" placeholder="University – program (years), one entry per line"></textarea></label><label>Languages<textarea name="languages" rows="3" placeholder="Language – proficiency, one entry per line"></textarea></label><label>Tools<textarea name="tools" rows="3" placeholder="List the tools you use and how you use them."></textarea></label><label>Coding skills<textarea name="coding" rows="3" placeholder="Describe the languages, engines, or frameworks you use."></textarea></label><div class="editor-actions"><button class="pill primary" type="submit">Save local preview</button><button type="submit" name="action" value="download">Download profile.js</button></div><p id="editor-status" role="status"></p></form></dialog>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6be1a50baf58e08',t:'MTc5NzU5NjIyOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6be1a50baf58e08',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
